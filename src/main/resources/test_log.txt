@@ -1,0 +1,8 @@
+INFO: Test case TC01 started
+INFO: Test case TC01 passed
+INFO: Test case TC02 started
+ERROR: TC02 failed due to NullPointerException
+INFO: Test case TC03 started
+ERROR: TC03 failed due to TimeoutException
+INFO: Test case TC04 started
+INFO: Test case TC04 passed
